@@ -1,0 +1,15 @@
+C:\Users\Student\source\repos\practika6\bin\Debug\practika6.exe.config
+C:\Users\Student\source\repos\practika6\bin\Debug\practika6.exe
+C:\Users\Student\source\repos\practika6\bin\Debug\practika6.pdb
+C:\Users\Student\source\repos\practika6\bin\Debug\MySql.Data.dll
+C:\Users\Student\source\repos\practika6\obj\Debug\practika6.csproj.AssemblyReference.cache
+C:\Users\Student\source\repos\practika6\obj\Debug\practika6.AddForm.resources
+C:\Users\Student\source\repos\practika6\obj\Debug\practika6.AdminForm.resources
+C:\Users\Student\source\repos\practika6\obj\Debug\practika6.EditForm.resources
+C:\Users\Student\source\repos\practika6\obj\Debug\practika6.Form1.resources
+C:\Users\Student\source\repos\practika6\obj\Debug\practika6.Properties.Resources.resources
+C:\Users\Student\source\repos\practika6\obj\Debug\practika6.csproj.GenerateResource.cache
+C:\Users\Student\source\repos\practika6\obj\Debug\practika6.csproj.CoreCompileInputs.cache
+C:\Users\Student\source\repos\practika6\obj\Debug\practika6.csproj.CopyComplete
+C:\Users\Student\source\repos\practika6\obj\Debug\practika6.exe
+C:\Users\Student\source\repos\practika6\obj\Debug\practika6.pdb
